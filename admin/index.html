@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Administration · OMR Association</title>
+<link rel="icon" href="../assets/logo-omr.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head><body>
+<div class="top">
+  <a class="tbrand" href="#dashboard"><img src="../assets/logo-omr.png" alt=""><span><b>Administration</b><small>OMR Association</small></span></a>
+  <button class="burger" id="burger" type="button" aria-label="Menu">☰</button>
+  <span class="status" id="status">Chargement…</span>
+  <div class="tactions">
+    <button class="b ghost" id="btnPreview" type="button">👁 Aperçu</button>
+    <button class="b yellow" id="btnPublish" type="button">🚀 Publier le site</button>
+  </div>
+</div>
+<div class="shell">
+  <aside id="side"></aside>
+  <main id="main"><div class="loading">Chargement de l’administration…</div></main>
+</div>
+<div class="modal" id="modal" hidden><div class="mbox" id="mbox"></div></div>
+<div class="toasts" id="toasts"></div>
+<script src="generator.js?v=8"></script>
+<script src="admin.js?v=8"></script>
+</body></html>

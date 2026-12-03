@@ -1,1 +1,1 @@
-Déposez ici les photos du club puis référencez-les dans assets/images.css.
+Dossier des photos du club, géré automatiquement par l’administration (rubrique « Toutes les photos »).

@@ -1,0 +1,709 @@
+{
+  "version": 1,
+  "general": {
+    "nom": "OMR Association",
+    "sousTitre": "Olympique Marcquois Rugby",
+    "surTitre": "Olympique Marcquois Rugby · depuis 1971",
+    "devise": "Plus qu’un club, une famille",
+    "annee": "1971",
+    "domaine": "www.omr-asso.com",
+    "emailContact": "",
+    "emailFormulaire": "",
+    "facebook": "",
+    "facebookLibelle": "OMR Association sur Facebook",
+    "siege": "137 boulevard Clemenceau\n59700 Marcq-en-Barœul",
+    "rna": "W595010781",
+    "directeurPublication": "Grégory Delpierre, président",
+    "presentationCourte": "Promouvoir le rugby amateur, formateur et performance à Marcq-en-Barœul depuis 1971.",
+    "adresse": "137 boulevard Clemenceau\n59700 Marcq-en-Barœul"
+  },
+  "accueil": {
+    "heroImage": "https://images.pexels.com/photos/14552791/pexels-photo-14552791.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "intro": "Depuis 1971, l’association fait vivre le rugby à Marcq-en-Barœul autour de la formation, de la transmission, de la convivialité et de l’engagement bénévole.",
+    "boutonPrincipal": "Rejoindre la famille OMR",
+    "stats": [
+      {
+        "valeur": "600",
+        "label": "licenciés"
+      },
+      {
+        "valeur": "1971",
+        "label": "année de fondation"
+      },
+      {
+        "valeur": "★★★",
+        "label": "école de rugby labellisée FFR"
+      }
+    ],
+    "bandeau": [
+      "Plus qu’un club, une famille",
+      "Former",
+      "Partager",
+      "Respect",
+      "Engagement",
+      "Convivialité",
+      "Depuis 1971"
+    ],
+    "association": {
+      "titre": "Bien plus qu’un club de rugby",
+      "texte": "L’OMR Association est le socle amateur et formateur du club. Elle réunit licenciés, familles, éducateurs et bénévoles autour d’un même projet : transmettre le goût du rugby et ses valeurs.",
+      "valeurs": [
+        "Formation",
+        "Respect",
+        "Engagement bénévole",
+        "Convivialité"
+      ],
+      "image": "https://images.pexels.com/photos/19082794/pexels-photo-19082794.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "image2": "https://images.unsplash.com/photo-1698746019802-ec43b1b0db29?fm=jpg&q=70&w=1800",
+      "badge": "+50 ans de transmission"
+    },
+    "parcoursTitre": "Une place pour chaque joueur",
+    "parcoursTexte": "Chaque parcours dispose de sa page : catégories, entraînements, encadrement et contacts.",
+    "infos": [
+      {
+        "icone": "🕒",
+        "titre": "Horaires d’entraînement",
+        "sousTitre": "École de rugby",
+        "lien": "ecole-de-rugby.html#planning"
+      },
+      {
+        "icone": "📝",
+        "titre": "Inscriptions & adhésion",
+        "sousTitre": "Procédures et documents",
+        "lien": "documents.html"
+      },
+      {
+        "icone": "🤝",
+        "titre": "Chartes parents & joueurs",
+        "sousTitre": "Nos engagements communs",
+        "lien": "documents.html"
+      },
+      {
+        "icone": "📅",
+        "titre": "Agenda",
+        "sousTitre": "Tournois, plateaux, événements",
+        "lien": "agenda.html"
+      },
+      {
+        "icone": "🎓",
+        "titre": "Centre de formation",
+        "sousTitre": "Sport & études",
+        "lien": "cfl.html"
+      },
+      {
+        "icone": "✉️",
+        "titre": "Nous contacter",
+        "sousTitre": "Formulaire de contact",
+        "lien": "contact.html"
+      }
+    ],
+    "rejoindre": {
+      "titre": "Envie de vivre\nle rugby avec nous ?",
+      "image": "https://images.pexels.com/photos/20192761/pexels-photo-20192761.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "etapes": [
+        {
+          "titre": "Venez essayer",
+          "texte": "Participez à une séance découverte dans la catégorie de votre âge."
+        },
+        {
+          "titre": "Inscrivez-vous",
+          "texte": "Licence, certificat médical et documents : on vous accompagne."
+        },
+        {
+          "titre": "Engagez-vous",
+          "texte": "Joueur, éducateur ou bénévole : chacun a sa place dans la famille OMR."
+        }
+      ]
+    }
+  },
+  "club": {
+    "titre": "Plus qu’un club, une famille",
+    "intro": "Depuis 1971, l’OMR Association rassemble joueurs, familles, éducateurs et bénévoles autour du rugby à Marcq-en-Barœul.",
+    "image": "https://images.pexels.com/photos/35102701/pexels-photo-35102701.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "image2": "https://images.pexels.com/photos/19082794/pexels-photo-19082794.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "histoireTitre": "Plus de 50 ans de rugby",
+    "histoire": "Fondé en 1971, l’Olympique Marcquois Rugby fait vivre le rugby à Marcq-en-Barœul depuis plus de cinquante ans.\n\nL’association est aujourd’hui le socle amateur et formateur du club : de l’école de rugby, labellisée 3 étoiles par la FFR, jusqu’aux seniors, elle accompagne environ 600 licenciés grâce à l’engagement de ses éducateurs et de ses bénévoles.\n\n**Texte à compléter** avec les grandes dates et les temps forts de l’histoire du club.",
+    "valeursTexte": "Des valeurs partagées sur le terrain comme en dehors.",
+    "comite": {
+      "titre": "La présidence",
+      "intro": "L’association est présidée par Grégory Delpierre.",
+      "niveaux": [
+        "Présidence"
+      ],
+      "membres": [
+        {
+          "prenom": "Grégory",
+          "nom": "Delpierre",
+          "role": "Président",
+          "niveau": "Présidence",
+          "photo": ""
+        }
+      ]
+    }
+  },
+  "pratiques": [
+    {
+      "id": "edr",
+      "file": "ecole-de-rugby.html",
+      "titre": "École de rugby",
+      "surTitre": "École de rugby",
+      "chip": "Baby → U12",
+      "resume": "Des premiers pas au rugby à l’apprentissage du jeu collectif, dans un cadre ludique et sécurisé.",
+      "heroTitre": "Découvrir, apprendre et aimer le rugby",
+      "intro": "L’École de rugby accueille les plus jeunes dans un cadre structuré, convivial et adapté à chaque âge. Les éducateurs transmettent les fondamentaux du rugby, le respect, l’entraide et le plaisir de jouer ensemble.",
+      "public": "Enfants des catégories Baby à U12",
+      "image": "https://cdn.pixabay.com/photo/2020/09/09/02/27/kids-5556307_1280.jpg",
+      "image2": "https://images.unsplash.com/photo-1698746019802-ec43b1b0db29?fm=jpg&q=70&w=1800",
+      "lieu": "Hippodrome de Marcq-en-Barœul",
+      "categories": [
+        {
+          "nom": "Baby",
+          "lieu": "",
+          "horaires": [
+            {
+              "jour": "Samedi",
+              "debut": "09:30",
+              "fin": "10:30"
+            }
+          ]
+        },
+        {
+          "nom": "U6",
+          "lieu": "",
+          "horaires": [
+            {
+              "jour": "Mercredi",
+              "debut": "14:00",
+              "fin": "15:00"
+            },
+            {
+              "jour": "Samedi",
+              "debut": "11:00",
+              "fin": "12:00"
+            }
+          ]
+        },
+        {
+          "nom": "U8",
+          "lieu": "",
+          "horaires": [
+            {
+              "jour": "Mercredi",
+              "debut": "14:00",
+              "fin": "15:30"
+            },
+            {
+              "jour": "Samedi",
+              "debut": "14:00",
+              "fin": "15:30"
+            }
+          ]
+        },
+        {
+          "nom": "U10",
+          "lieu": "",
+          "horaires": [
+            {
+              "jour": "Mercredi",
+              "debut": "14:00",
+              "fin": "15:30"
+            },
+            {
+              "jour": "Samedi",
+              "debut": "14:00",
+              "fin": "15:30"
+            }
+          ]
+        },
+        {
+          "nom": "U12",
+          "lieu": "",
+          "horaires": [
+            {
+              "jour": "Mercredi",
+              "debut": "16:00",
+              "fin": "17:30"
+            },
+            {
+              "jour": "Samedi",
+              "debut": "14:00",
+              "fin": "15:30"
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "titre": "Les catégories",
+          "texte": "Baby, U6, U8, U10 et U12. Chaque catégorie bénéficie d’un encadrement et d’un programme adaptés."
+        },
+        {
+          "titre": "Les entraînements",
+          "texte": "Le mercredi après-midi et le samedi, à l’Hippodrome de Marcq-en-Barœul, avec des créneaux adaptés à chaque catégorie."
+        },
+        {
+          "titre": "L’encadrement",
+          "texte": "Des éducateurs et responsables de catégorie à l’écoute des enfants et des familles."
+        },
+        {
+          "titre": "Tournois et plateaux",
+          "texte": "Plateaux, tournois et temps forts rythment la saison : retrouvez-les dans l’agenda."
+        }
+      ],
+      "label": {
+        "etoiles": 3,
+        "titre": "Label École de rugby FFR",
+        "texte": "Notre école de rugby est labellisée **3 étoiles** par la Fédération Française de Rugby.\n\nCe label distingue les écoles de rugby qui offrent aux enfants un accueil, un encadrement et un projet éducatif de qualité. Il récompense l’engagement de nos éducateurs et de nos bénévoles."
+      }
+    },
+    {
+      "id": "jeunes",
+      "file": "jeunes.html",
+      "titre": "Jeunes",
+      "surTitre": "Pôle Jeunes",
+      "chip": "M14 → U18",
+      "resume": "Accompagner la progression sportive et humaine de chaque joueuse et chaque joueur.",
+      "heroTitre": "Progresser et construire son parcours de joueur",
+      "intro": "Le pôle Jeunes accompagne chaque joueur dans sa progression technique, physique et collective. Le projet sportif reste indissociable de la formation humaine et de la réussite scolaire.",
+      "public": "M14, U16 Alamercery et U18 Nationale",
+      "image": "https://images.pexels.com/photos/34085839/pexels-photo-34085839.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "image2": "https://images.pexels.com/photos/33879951/pexels-photo-33879951.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "lieu": "",
+      "label": {
+        "etoiles": 0,
+        "titre": "",
+        "texte": ""
+      },
+      "categories": [
+        {
+          "nom": "M14",
+          "lieu": "",
+          "horaires": []
+        },
+        {
+          "nom": "U16 Alamercery",
+          "lieu": "",
+          "horaires": []
+        },
+        {
+          "nom": "U18 Nationale",
+          "lieu": "",
+          "horaires": []
+        }
+      ],
+      "sections": [
+        {
+          "titre": "Les catégories",
+          "texte": "M14, U16 en championnat Alamercery et U18 en championnat Nationale : groupes, encadrement et organisation de la saison."
+        },
+        {
+          "titre": "Le projet de formation",
+          "texte": "Une progression structurée autour de la technique individuelle, du jeu collectif et de la préparation physique, avec le Centre de Formation Labellisé comme prolongement."
+        },
+        {
+          "titre": "Calendriers et résultats",
+          "texte": "Les prochaines rencontres et déplacements sont annoncés dans l’agenda."
+        },
+        {
+          "titre": "Informations familles",
+          "texte": "Horaires, transports, équipements, documents administratifs et contacts des responsables."
+        }
+      ]
+    },
+    {
+      "id": "seniors",
+      "file": "seniors.html",
+      "titre": "Seniors",
+      "surTitre": "Équipes Seniors",
+      "chip": "Espoirs · R2 · Rugby à 5",
+      "resume": "Pratiquer, progresser et défendre les couleurs de l’association, sur le terrain et en dehors.",
+      "heroTitre": "Porter les couleurs de l’OMR Association",
+      "intro": "Les équipes Seniors permettent de poursuivre la pratique dans un projet sportif exigeant et convivial. Elles incarnent l’ancrage amateur de l’OMR et l’attachement aux valeurs collectives du club.",
+      "public": "Espoirs, Régionale 2 et Rugby à 5",
+      "image": "https://images.pexels.com/photos/20192745/pexels-photo-20192745.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "image2": "https://images.pexels.com/photos/20192761/pexels-photo-20192761.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "lieu": "",
+      "label": {
+        "etoiles": 0,
+        "titre": "",
+        "texte": ""
+      },
+      "categories": [
+        {
+          "nom": "Espoirs",
+          "lieu": "",
+          "horaires": []
+        },
+        {
+          "nom": "Régionale 2",
+          "lieu": "",
+          "horaires": []
+        },
+        {
+          "nom": "Rugby à 5",
+          "lieu": "",
+          "horaires": []
+        }
+      ],
+      "sections": [
+        {
+          "titre": "Les équipes",
+          "texte": "Espoirs, Régionale 2 et Rugby à 5 : des collectifs pour tous les profils, de la compétition au rugby à toucher."
+        },
+        {
+          "titre": "Entraînements",
+          "texte": "Consultez les créneaux et lieux d’entraînement dans le planning ci-dessous."
+        },
+        {
+          "titre": "Calendriers et résultats",
+          "texte": "Les rencontres à venir sont annoncées dans l’agenda."
+        },
+        {
+          "titre": "Rejoindre l’équipe",
+          "texte": "Contactez-nous pour participer à un entraînement ou obtenir des renseignements."
+        }
+      ]
+    }
+  ],
+  "actualites": {
+    "intro": "Toute l’actualité de l’association : école de rugby, jeunes, seniors et vie du club.",
+    "image": "https://images.pexels.com/photos/35102701/pexels-photo-35102701.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "articles": [
+      {
+        "slug": "bienvenue-sur-le-nouveau-site",
+        "titre": "Bienvenue sur le nouveau site de l’OMR Association",
+        "date": "2026-12-03",
+        "categorie": "Association",
+        "image": "https://images.pexels.com/photos/19082794/pexels-photo-19082794.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "resume": "Horaires, documents, agenda, centre de formation, Club 500 : toutes les informations de l’association réunies au même endroit.",
+        "contenu": "L’OMR Association se dote d’un nouveau site, pensé pour les licenciés, les familles, les éducateurs, les bénévoles et nos soutiens.\n\nVous y retrouverez les horaires d’entraînement, l’agenda des événements, les documents utiles, la présentation de notre Centre de Formation Labellisé et du Club 500.\n\n**Plus qu’un club, une famille** : bonne visite !"
+      },
+      {
+        "slug": "exemple-tournoi-ecole-de-rugby",
+        "titre": "Exemple : retour sur le tournoi de l’école de rugby",
+        "date": "2026-11-15",
+        "categorie": "École de rugby",
+        "image": "https://cdn.pixabay.com/photo/2020/09/09/02/27/kids-5556307_1280.jpg",
+        "resume": "Article d’exemple à remplacer depuis l’administration.",
+        "contenu": "Ceci est un article d’exemple. Remplacez-le ou supprimez-le depuis l’administration, rubrique Actualités."
+      }
+    ]
+  },
+  "agenda": {
+    "intro": "Tournois, plateaux, matchs et temps forts de la vie associative.",
+    "image": "https://cdn.pixabay.com/photo/2020/09/09/02/27/kids-5556307_1280.jpg",
+    "evenements": [
+      {
+        "titre": "Exemple : tournoi de Noël de l’École de rugby",
+        "date": "2026-12-12",
+        "debut": "14:00",
+        "fin": "17:00",
+        "lieu": "Hippodrome de Marcq-en-Barœul",
+        "categorie": "École de rugby",
+        "description": "Événement d’exemple à modifier depuis l’administration."
+      },
+      {
+        "titre": "Exemple : galette des rois du club",
+        "date": "2027-01-16",
+        "debut": "18:00",
+        "fin": "",
+        "lieu": "Club-house",
+        "categorie": "Vie du club",
+        "description": ""
+      }
+    ]
+  },
+  "partenaires": {
+    "titre": "Ils nous soutiennent",
+    "intro": "Entreprises, commerces et institutions qui accompagnent le projet de l’association.",
+    "image": "https://images.pexels.com/photos/35102701/pexels-photo-35102701.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "imageCta": "https://images.pexels.com/photos/20192745/pexels-photo-20192745.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "texteCta": "Soutenir l’OMR Association, c’est accompagner la formation de centaines de jeunes joueurs et rejoindre un réseau local attaché aux valeurs du rugby.",
+    "niveaux": [
+      "Partenaires majeurs",
+      "Partenaires officiels",
+      "Supporters"
+    ],
+    "sponsors": [
+      {
+        "nom": "Votre entreprise ici",
+        "niveau": "Partenaires majeurs",
+        "logo": "",
+        "url": ""
+      },
+      {
+        "nom": "Votre commerce ici",
+        "niveau": "Supporters",
+        "logo": "",
+        "url": ""
+      }
+    ]
+  },
+  "club500": {
+    "image": "https://images.unsplash.com/photo-1698746019802-ec43b1b0db29?fm=jpg&q=70&w=1800",
+    "objectif": 500,
+    "membres": 0,
+    "listeMembres": [],
+    "titre": "Club 500",
+    "accroche": "Devenez membre du Club 500",
+    "saison": "2026-2027",
+    "intro": "Le Club 500 réunit les supporters qui soutiennent concrètement le développement de l’OMR Association : l’école de rugby, la formation et le centre de formation.",
+    "conceptTitre": "Pourquoi devenir membre ?",
+    "concept": "- Vous contribuez au **développement de votre club** et de son association\n- Vous renforcez l’**école de rugby** et la qualité de sa formation\n- Vous permettez à nos enfants de vivre de **belles rencontres et de beaux déplacements** avec de grands clubs français et étrangers\n- Vous soutenez la montée en puissance de notre **Centre de Formation**, qui a vocation à permettre à nos jeunes de jouer à terme en équipe première",
+    "montant": "500 € / an",
+    "optionsMontant": "Vous pouvez aussi verser 1 000 € ou 1 500 € à la place des 500 € standards.",
+    "coutNet": "170 €",
+    "mentionFiscale": "Vous recevez un reçu fiscal vous permettant de bénéficier d’une **réduction d’impôt de 330 €**, soit un coût annuel net de **170 €** sur la base du versement standard de 500 €.",
+    "lienAdhesion": "https://olympique-marcquois-rugby1.sporteasy.net/collections/41594/",
+    "groupes": [
+      {
+        "titre": "Vos avantages de membre",
+        "icone": "🏉",
+        "items": [
+          "Votre casquette collector CLUB 500",
+          "Une invitation au barbecue de fin d’année du club, en présence de joueurs",
+          "Votre carte de membre pour la saison"
+        ]
+      }
+    ],
+    "avantages": [],
+    "etapes": [
+      {
+        "titre": "Versez votre cotisation",
+        "texte": "500 € par an (ou 1 000 € / 1 500 €), en ligne via le formulaire d’adhésion."
+      },
+      {
+        "titre": "Recevez votre reçu fiscal",
+        "texte": "Il vous permet de bénéficier d’une réduction d’impôt de 330 € (coût net de 170 € pour 500 €)."
+      },
+      {
+        "titre": "Recevez votre carte de membre",
+        "texte": "Et profitez de tous les avantages du Club 500 pendant la saison."
+      }
+    ]
+  },
+  "documents": {
+    "intro": "Procédures d’adhésion, chartes et documents utiles pour les licenciés et les familles.",
+    "image": "https://images.pexels.com/photos/34085839/pexels-photo-34085839.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "categories": [
+      "Adhésion",
+      "Chartes"
+    ],
+    "fichiers": [
+      {
+        "titre": "Procédure d’adhésion (modèle)",
+        "categorie": "Adhésion",
+        "description": "Les étapes pour inscrire un joueur à l’OMR Association.",
+        "fichier": "documents/procedure-adhesion-modele.pdf"
+      },
+      {
+        "titre": "Charte parents & joueurs (modèle)",
+        "categorie": "Chartes",
+        "description": "Nos engagements communs sur le terrain et en dehors.",
+        "fichier": "documents/charte-parents-joueurs-modele.pdf"
+      }
+    ]
+  },
+  "contact": {
+    "intro": "Une question sur une inscription, un entraînement, le centre de formation, un partenariat ou le Club 500 ? Écrivez-nous.",
+    "image": "https://images.pexels.com/photos/19082794/pexels-photo-19082794.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "sujets": [
+      "Inscription / séance d’essai",
+      "École de rugby",
+      "Jeunes",
+      "Seniors",
+      "Partenariat",
+      "Club 500",
+      "Bénévolat",
+      "Centre de formation (CFL)",
+      "Autre"
+    ],
+    "complement": ""
+  },
+  "cfl": {
+    "menu": "Centre de formation (CFL)",
+    "titre": "Former les joueurs de demain",
+    "intro": "Le Centre de Formation Labellisé de l’OMR permet à de jeunes joueurs de viser le plus haut niveau de pratique, en menant de front un parcours scolaire, universitaire ou professionnel, avec des établissements partenaires du collège à l’enseignement supérieur.",
+    "badge": "Structure labellisée par la FFR",
+    "bandeau": "Viser le plus haut niveau, sans sacrifier ses études",
+    "image": "https://images.pexels.com/photos/34085839/pexels-photo-34085839.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "image2": "https://images.pexels.com/photos/19082794/pexels-photo-19082794.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "definitionTitre": "Qu’est-ce qu’un CFL ?",
+    "definition": "Le Centre de Formation Labellisé (CFL) est une structure reconnue par la Fédération Française de Rugby. Il est mis en place par un club évoluant en Nationale et offre à de jeunes joueurs une double formation : une **formation sportive** pour accéder au niveau de pratique le plus compétitif possible, et un **enseignement scolaire, universitaire ou professionnel**.\n\nLa labellisation est délivrée par la Fédération, sur proposition de la Direction Technique Nationale. Elle n’est accordée que si le fonctionnement du centre respecte un cahier des charges de référence, qui impose la recherche de l’excellence dans la formation et le respect des valeurs propres au rugby.\n\nL’ambition : permettre à chaque jeune de **rêver du plus haut niveau**, tout en restant pleinement ancré dans la réalité de ses études et de son avenir professionnel.",
+    "sourceUrl": "https://www.ffr.fr/actualites/au-coeur-du-jeu/centres-dentrainement-et-centres-de-formation-labellises-la-jeunesse-a-droit-aux-meilleures-formations",
+    "sourceLibelle": "Fédération Française de Rugby – Centres d’entraînement et centres de formation labellisés",
+    "piliersTitre": "Deux projets menés de front",
+    "piliersTexte": "Au CFL, la formation sportive et la formation scolaire ou professionnelle ne sont jamais opposées : elles sont conçues ensemble, dans un même projet.",
+    "piliers": [
+      {
+        "titre": "La formation sportive",
+        "texte": "Un entraînement structuré et exigeant pour progresser techniquement, physiquement et tactiquement, au contact d’un club évoluant en Nationale."
+      },
+      {
+        "titre": "La réussite scolaire et professionnelle",
+        "texte": "Des établissements partenaires, des emplois du temps compatibles et, selon les cas, un internat pour réussir ses études du collège jusqu’au diplôme."
+      },
+      {
+        "titre": "Les valeurs du rugby",
+        "texte": "Respect, engagement, solidarité : former des joueurs performants, mais aussi des jeunes adultes épanouis et responsables."
+      }
+    ],
+    "filiereTitre": "Une étape de la filière fédérale",
+    "filiereTexte": "Écoles de rugby, centres de suivi des moins de 15 ans, centres d’entraînement et de formation labellisés, centres agréés, Académies et Pôles : le rugby français s’est structuré pour offrir à chaque jeune une solution à la hauteur de son âge et de son niveau. Le CFL en est une étape clé.",
+    "filiere": [
+      "Écoles de rugby",
+      "Centres de suivi moins de 15 ans",
+      "Centres d’entraînement labellisés (CEL)",
+      "Centres de formation labellisés (CFL)",
+      "Centres de formation agréés",
+      "Académies – Pôles Espoirs",
+      "Pôles France"
+    ],
+    "omrTitre": "Le CFL de l’OMR",
+    "omrTexte": "Le Centre de Formation de l’OMR a pour vocation de permettre à nos jeunes joueurs d’évoluer, à terme, en **équipe première**.\n\nIl s’appuie sur un réseau d’établissements partenaires, du collège à l’enseignement supérieur, pour que chaque joueur puisse concilier entraînement de haut niveau et réussite de son projet scolaire, universitaire ou professionnel.",
+    "infos": [
+      {
+        "label": "Responsable sportif",
+        "valeur": "Geoffrey Cazanave"
+      },
+      {
+        "label": "Établissements partenaires",
+        "valeur": "6, du collège à l’enseignement supérieur"
+      },
+      {
+        "label": "Internat",
+        "valeur": "Collège, lycée général et lycée professionnel"
+      },
+      {
+        "label": "Suivi médical",
+        "valeur": "À compléter"
+      }
+    ],
+    "partenairesTitre": "Nos établissements partenaires",
+    "partenairesTexte": "Du collège à l’enseignement supérieur, un parcours complet pour concilier rugby et études.",
+    "partenaires": [
+      {
+        "nom": "Collège Saint-Exupéry",
+        "ville": "Hellemmes",
+        "type": "Collège",
+        "niveaux": "3e",
+        "atouts": [
+          "Internat"
+        ]
+      },
+      {
+        "nom": "Lycée Gambetta",
+        "ville": "Tourcoing",
+        "type": "Lycée général",
+        "niveaux": "De la 2nde à la Terminale (voie générale)",
+        "atouts": [
+          "Internat"
+        ]
+      },
+      {
+        "nom": "Lycée professionnel Jacques-Yves Cousteau",
+        "ville": "Wasquehal",
+        "type": "Lycée professionnel",
+        "niveaux": "De la 2nde au BTS",
+        "atouts": [
+          "Internat",
+          "Salle de musculation"
+        ]
+      },
+      {
+        "nom": "Université de Lille",
+        "ville": "Lille",
+        "type": "Université",
+        "niveaux": "Toutes filières",
+        "atouts": []
+      },
+      {
+        "nom": "JUNIA – HEI",
+        "ville": "",
+        "type": "École d’ingénieurs",
+        "niveaux": "École partenaire – enseignement supérieur",
+        "atouts": []
+      },
+      {
+        "nom": "SKEMA Business School",
+        "ville": "",
+        "type": "École de management",
+        "niveaux": "École partenaire – enseignement supérieur",
+        "atouts": []
+      }
+    ],
+    "candidatureTitre": "Rejoindre le CFL",
+    "candidatureTexte": "Les candidatures sont étudiées chaque saison par l’encadrement du centre de formation.",
+    "etapes": [
+      {
+        "titre": "Prendre contact",
+        "texte": "Écrivez-nous via le formulaire de contact en choisissant le sujet « Centre de formation (CFL) »."
+      },
+      {
+        "titre": "Détection",
+        "texte": "Le joueur est invité à participer à des séances d’entraînement ou à une journée de détection."
+      },
+      {
+        "titre": "Entretien et admission",
+        "texte": "Un entretien avec le joueur et sa famille permet de valider le projet sportif et scolaire."
+      }
+    ]
+  },
+  "cgu": {
+    "titre": "Mentions légales & CGU",
+    "intro": "Conditions générales d’utilisation, mentions légales et informations sur la protection de vos données personnelles.",
+    "image": "https://images.pexels.com/photos/19082794/pexels-photo-19082794.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "miseAJour": "2026-12-03",
+    "articles": [
+      {
+        "titre": "Objet",
+        "texte": "Les présentes conditions générales d’utilisation (CGU) encadrent l’accès et l’utilisation du site {{domaine}}, édité par {{nom}}.\n\nToute consultation du site implique l’acceptation sans réserve des présentes CGU."
+      },
+      {
+        "titre": "Éditeur du site",
+        "texte": "- **Éditeur** : {{nom}} (Olympique Marcquois Rugby), association régie par la loi du 1er juillet 1901\n- **Siège social** : {{siege}}\n- **Numéro RNA** : {{rna}}\n- **Directeur de la publication** : {{directeur}}\n- **Contact** : [formulaire de contact](contact.html)"
+      },
+      {
+        "titre": "Hébergement",
+        "texte": "Le site est hébergé par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.\n\nLe nom de domaine est enregistré auprès de Squarespace Domains."
+      },
+      {
+        "titre": "Accès au site",
+        "texte": "Le site est accessible gratuitement, en principe 24 heures sur 24 et 7 jours sur 7, sauf interruption pour maintenance ou en cas de force majeure.\n\nL’association s’efforce de maintenir le site accessible mais ne peut garantir une disponibilité permanente."
+      },
+      {
+        "titre": "Propriété intellectuelle",
+        "texte": "Le logo, la marque, les textes, les photographies et l’ensemble des contenus du site sont la propriété de l’association ou sont utilisés avec l’autorisation de leurs auteurs.\n\nToute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation écrite préalable de l’association est interdite.\n\nCertaines photographies d’illustration sont issues de banques d’images libres de droits (Pexels, Pixabay, Unsplash)."
+      },
+      {
+        "titre": "Droit à l’image",
+        "texte": "Les photographies de licenciés sont publiées avec leur autorisation et, pour les mineurs, avec l’autorisation de leurs représentants légaux.\n\nToute personne peut demander le retrait d’une photographie la représentant en écrivant à l’association via le [formulaire de contact](contact.html). La demande est traitée dans les meilleurs délais."
+      },
+      {
+        "titre": "Données personnelles",
+        "texte": "**Responsable du traitement** : {{nom}}, représentée par son président.\n\n**Données collectées** : le site ne collecte des données personnelles que par le formulaire de contact (nom, adresse e-mail, téléphone facultatif, contenu du message).\n\n**Finalité et base légale** : ces données servent uniquement à répondre à votre demande. Leur traitement repose sur votre consentement, exprimé en cochant la case prévue dans le formulaire.\n\n**Destinataires** : les messages sont acheminés par le service tiers FormSubmit, susceptible de traiter les données hors de l’Union européenne, puis reçus par la messagerie de l’association. Les données ne sont ni vendues ni cédées.\n\n**Durée de conservation** : le temps nécessaire au traitement de votre demande, et au maximum trois ans après le dernier échange.\n\n**Vos droits** : conformément au Règlement général sur la protection des données (RGPD) et à la loi « Informatique et Libertés », vous disposez des droits suivants :\n- droit d’accès, de rectification et d’effacement de vos données\n- droit d’opposition et de limitation du traitement\n- droit à la portabilité de vos données\n- droit de retirer votre consentement à tout moment\n\nPour exercer ces droits, contactez l’association via le [formulaire de contact](contact.html). Vous pouvez également introduire une réclamation auprès de la CNIL ([www.cnil.fr](https://www.cnil.fr))."
+      },
+      {
+        "titre": "Cookies et services tiers",
+        "texte": "Le site ne dépose aucun cookie publicitaire ni de mesure d’audience.\n\nPour son affichage, le site fait appel à des services tiers (Google Fonts pour les polices de caractères, banques d’images pour certaines photographies). Ces services peuvent recevoir l’adresse IP du visiteur afin de délivrer les contenus demandés."
+      },
+      {
+        "titre": "Liens externes",
+        "texte": "Le site peut contenir des liens vers des sites tiers (Fédération Française de Rugby, réseaux sociaux, partenaires, plateforme d’adhésion…). L’association n’exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu."
+      },
+      {
+        "titre": "Responsabilité",
+        "texte": "Les informations publiées (horaires, lieux, événements…) sont fournies à titre indicatif et peuvent évoluer. L’association s’efforce de les tenir à jour mais ne saurait être tenue responsable d’une erreur, d’une omission ou d’une indisponibilité du site."
+      },
+      {
+        "titre": "Modification des CGU",
+        "texte": "L’association peut modifier les présentes CGU à tout moment. La version applicable est celle publiée en ligne à la date de consultation du site."
+      },
+      {
+        "titre": "Droit applicable",
+        "texte": "Les présentes CGU sont régies par le droit français. En cas de litige, une solution amiable sera recherchée avant toute action devant les tribunaux compétents."
+      }
+    ]
+  },
+  "contentVersion": 8
+}
