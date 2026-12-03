@@ -1,0 +1,17 @@
+OMR Association – mise à jour v8 (corrections)
+Club 500 : saison 2026-2027, réduction d’impôt, suppression des avantages liés à la SA
+CFL : responsable sportif Geoffrey Cazanave, JUNIA-HEI et SKEMA en écoles partenaires
+
+FICHIERS À REMPLACER DANS LE DÉPÔT GITHUB (mêmes emplacements) :
+  admin/generator.js
+  admin/admin-v7.js
+  admin/index.html
+  assets/styles-v7.css
+
+PROCÉDURE :
+1. GitHub → dossier « admin » → Add file → Upload files → déposez les 3 fichiers → Commit changes.
+2. GitHub → dossier « assets » → Upload files → déposez styles-v7.css → Commit changes.
+3. Après 1 à 2 minutes, ouvrez www.omr-asso.com/admin/ et actualisez avec Ctrl + F5.
+4. Vérifiez avec « Aperçu » (pages Club 500 et Centre de formation), puis « Publier le site ».
+
+Les corrections s’appliquent une seule fois ; vos autres contenus ne sont pas modifiés.
