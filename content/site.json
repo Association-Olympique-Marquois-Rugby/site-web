@@ -630,6 +630,13 @@
         "type": "École de management",
         "niveaux": "École partenaire – enseignement supérieur",
         "atouts": []
+      },
+      {
+        "nom": "Lycée Turgot",
+        "ville": "Roubaix",
+        "type": "Lycée professionnel",
+        "niveaux": "",
+        "atouts": []
       }
     ],
     "candidatureTitre": "Rejoindre le CFL",
