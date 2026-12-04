@@ -403,22 +403,22 @@
     "image": "https://cdn.pixabay.com/photo/2020/09/09/02/27/kids-5556307_1280.jpg",
     "evenements": [
       {
-        "titre": "Exemple : tournoi de Noël de l’École de rugby",
-        "date": "2026-12-12",
-        "debut": "14:00",
-        "fin": "17:00",
+        "titre": "Tournoi Labbe-Cottenye",
+        "date": "2027-04-10",
+        "debut": "09:00",
+        "fin": "18:00",
         "lieu": "Hippodrome de Marcq-en-Barœul",
         "categorie": "École de rugby",
-        "description": "Événement d’exemple à modifier depuis l’administration."
+        "description": "La 20ème édition du Tournoi Labbe - Cottenye (catégorie U14) se déroulera le **dimanche 10 avril** 2026 à l'Hippodrome du Croisé Laroche.\nVenez nombreux soutenir nos U14 !"
       },
       {
-        "titre": "Exemple : galette des rois du club",
-        "date": "2027-01-16",
-        "debut": "18:00",
-        "fin": "",
-        "lieu": "Club-house",
-        "categorie": "Vie du club",
-        "description": ""
+        "titre": "Tournoi U12 Laborde",
+        "date": "2027-05-01",
+        "debut": "09:00",
+        "fin": "18:00",
+        "lieu": "Hippodrome de Marcq-en-Baroeul",
+        "categorie": "Ecole de rugby",
+        "description": "Première édition de notre tournoi à destination de la catégorie U12 !\n\nCréé en mémoire de Robert Laborde, dit \"Tonton\", membre fondateur de l'association Olympique Marcquois Rugby et disparu en juillet 2026, ce tournoi devient un évènement majeur pour notre école de rugby.\n\nTonton a été bien plus qu’un simple membre,  il a été l’âme de notre association, celui qui a posé les premières pierres de ce que nous sommes aujourd’hui. Son engagement sans faille, sa passion et sa générosité ont inspiré des générations de sportifs et de bénévoles."
       }
     ]
   },
