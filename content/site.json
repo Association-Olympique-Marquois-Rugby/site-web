@@ -414,6 +414,15 @@
     "image": "https://images.pexels.com/photos/35102701/pexels-photo-35102701.jpeg?auto=compress&cs=tinysrgb&w=1800",
     "articles": [
       {
+        "titre": "Nouvelle actualité",
+        "date": "2024-04-22",
+        "categorie": "Vie du club",
+        "resume": "Notre équipe de Régionale 3 est championne !",
+        "contenu": "Champions régionaux 🏉🥳\n\nNotre équipe Régionale 3, en entente avec l’ Ovale Club de Phalempin, s’est imposée sur le score de 57-18 en finale régionale au Stadium MEL face au Rugby Intercommunal Plessis Lagny🔥\nBRAVO À TOUS ! 💛💙",
+        "image": "photos/20240422-champions-regionale3-mx99ckv5.jpg",
+        "slug": "nouvelle-actualite"
+      },
+      {
         "titre": "Académie du Stade Toulousain à l'OMR",
         "date": "2026-12-04",
         "categorie": "Vie du club",
