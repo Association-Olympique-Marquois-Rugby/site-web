@@ -137,6 +137,13 @@
           "role": "Président",
           "niveau": "Présidence",
           "photo": ""
+        },
+        {
+          "prenom": "Christophe",
+          "nom": "Joly",
+          "role": "Vice Président ",
+          "niveau": "Présidence",
+          "photo": ""
         }
       ]
     }
