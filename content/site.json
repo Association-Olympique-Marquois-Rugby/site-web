@@ -125,10 +125,11 @@
     "histoire": "Fondé en 1971, l’Olympique Marcquois Rugby fait vivre le rugby à Marcq-en-Barœul depuis plus de cinquante ans.\n\nL’association est aujourd’hui le socle amateur et formateur du club : de l’école de rugby, labellisée 3 étoiles par la FFR, jusqu’aux seniors, elle accompagne environ 600 licenciés grâce à l’engagement de ses éducateurs et de ses bénévoles.\n\n**Texte à compléter** avec les grandes dates et les temps forts de l’histoire du club.",
     "valeursTexte": "Des valeurs partagées sur le terrain comme en dehors.",
     "comite": {
-      "titre": "La présidence",
+      "titre": "Organigramme",
       "intro": "L’association est présidée par Grégory Delpierre.",
       "niveaux": [
-        "Présidence"
+        "Présidence",
+        "Ecole de rugby"
       ],
       "membres": [
         {
@@ -143,6 +144,20 @@
           "nom": "Joly",
           "role": "Vice Président ",
           "niveau": "Présidence",
+          "photo": ""
+        },
+        {
+          "prenom": "Mélanie",
+          "nom": "Lemancel",
+          "role": "Responsable EDR",
+          "niveau": "Ecole de rugby",
+          "photo": ""
+        },
+        {
+          "prenom": "Joël",
+          "nom": "Négrier",
+          "role": "Secrétaire EDR",
+          "niveau": "Ecole de rugby",
           "photo": ""
         }
       ]
