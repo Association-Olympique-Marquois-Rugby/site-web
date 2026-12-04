@@ -129,7 +129,8 @@
       "intro": "L’association est présidée par Grégory Delpierre.",
       "niveaux": [
         "Présidence",
-        "Ecole de rugby"
+        "Ecole de rugby",
+        "CFL"
       ],
       "membres": [
         {
@@ -158,6 +159,13 @@
           "nom": "Négrier",
           "role": "Secrétaire EDR",
           "niveau": "Ecole de rugby",
+          "photo": ""
+        },
+        {
+          "prenom": "Geoffrey",
+          "nom": "Cazanave",
+          "role": "Responsable Sportif",
+          "niveau": "CFL",
           "photo": ""
         }
       ]
