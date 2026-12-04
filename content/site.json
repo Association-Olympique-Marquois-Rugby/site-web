@@ -167,6 +167,13 @@
           "role": "Responsable Sportif",
           "niveau": "CFL",
           "photo": ""
+        },
+        {
+          "prenom": "Sylvain",
+          "nom": "Verrier",
+          "role": "Responsable relations écoles",
+          "niveau": "CFL",
+          "photo": ""
         }
       ]
     }
